@@ -1,7 +1,5 @@
-<h1 align="center">Hi 👋, I'm M1K3</h1>
+<h1 align="center">Hi 👋, I'm FrontlinePress</h1>
 <h3 align="center">The creator of MatrixNL.nl and P2000Haaglanden.nl</h3>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=m1k3-nl" alt="m1k3-nl" /></a> </p>
 
 - 🔭 I’m currently working as **Operations @ Iceline Hosting**
 
